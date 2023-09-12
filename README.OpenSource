@@ -1,6 +1,6 @@
 [
     {
-        "Name": "chromium_third_party_minizip",                   # 上游开源软件名全称
+        "Name": "minizip",                   # 上游开源软件名全称
         "License": "zlib-acknowledgement"    # 上游开源软件中包含的许可证信息
         "License File":"LICENSE"      # 许可证所在文件路径
         "Version Number": "1ff40343b55e738d941abb51c70eddb803db16e2",
@@ -8,7 +8,7 @@
         "Description": "第三方软件minizip"           # 开源软件功能描述
     },
     {
-        "Name": "chromium_third_party_minizip",                   # 上游开源软件名全称
+        "Name": "minizip",                   # 上游开源软件名全称
         "License":"bzip2-1.0.6"     # 上游开源软件中包含的许可证信息
         "License File":"LICENSE"      # 许可证所在文件路径
         "Version Number": "1ff40343b55e738d941abb51c70eddb803db16e2",
@@ -16,7 +16,7 @@
         "Description": "第三方软件minizip"           # 开源软件功能描述
     },
     {
-        "Name": "chromium_third_party_minizip",                   # 上游开源软件名全称
+        "Name": "minizip",                   # 上游开源软件名全称
         "License": "Zlib"   # 上游开源软件中包含的许可证信息
         "License File":"LICENSE"      # 许可证所在文件路径
         "Version Number": "1ff40343b55e738d941abb51c70eddb803db16e2",
@@ -24,7 +24,7 @@
         "Description": "第三方软件minizip"           # 开源软件功能描述
     },
     {
-        "Name": "chromium_third_party_minizip",                   # 上游开源软件名全称
+        "Name": "minizip",                   # 上游开源软件名全称
         "License":"Brian Gladman License"，   # 上游开源软件中包含的许可证信息
         "License File":"LICENSE"      # 许可证所在文件路径
         "Version Number": "1ff40343b55e738d941abb51c70eddb803db16e2",
@@ -32,7 +32,7 @@
         "Description": "第三方软件minizip"           # 开源软件功能描述
     },
     {
-        "Name": "chromium_third_party_minizip",                   # 上游开源软件名全称
+        "Name": "minizip",                   # 上游开源软件名全称
         "License": "Unknown License file reference"    # 上游开源软件中包含的许可证信息
         "License File":"LICENSE"      # 许可证所在文件路径
         "Version Number": "1ff40343b55e738d941abb51c70eddb803db16e2",
