@@ -65,14 +65,17 @@ used to filter file path.
                  <policyitem type="compatibility" name="Zlib" path="mz*.*" desc="经法务确认经法务确认为宽松型许可证" />
                  <policyitem type="compatibility" name="Zlib" path="test/fuzz.*" desc="经法务确认经法务确认为宽松型许可证" />
                  <policyitem type="compatibility" name="Zlib" path="test/test.c" desc="经法务确认经法务确认为宽松型许可证" />
-                 <policyitem type="compatibility" name="Unknown License file reference" path="mz*.*" desc="经法务确认经法务确认为宽松型许可证" />
                  <policyitem type="compatibility" name="Brian Gladman License" path="lib/brg.*" desc="经法务确认经法务确认为宽松型许可证" />
-                 <policyitem type="compatibility" name="Unknown License file reference" path="lib/bzip2.*" desc="经法务确认经法务确认为宽松型许可证" />
                  <policyitem type="compatibility" name="zlib-acknowledgement" path="LICENSE" desc="经法务确认经法务确认为宽松型许可证" />
                  <policyitem type="compatibility" name="bzip2-1.0.6" path="lib/bzip2/LICENSE" desc="经法务确认经法务确认为宽松型许可证" />
+                 <policyitem type="compatibility" name="LPPL-1.2" path="lib/bzip2.*" desc="经法务确认经法务确认为宽松型许可证" />
+                 <policyitem type="compatibility" name="LPPL-1.2" path="mz*.*" desc="经法务确认经法务确认为宽松型许可证" />
             </policy>
         </policylist>
         <filefilterlist>
+            <filefilter name="defaultPolicyFilter" desc="Filters for compatibility,license header policies">
+                <filteritem type="filepath" name="Minizip.podspec" desc="chromium原生文件无license" />
+            </filefilter>
             <filefilter name="readmeOpenSourcefileNamePolicFilter">
                 <filteritem type="filepath" name="README.OpenSource" desc="Filter readme.opensource files" />
             </filefilter>
@@ -104,21 +107,17 @@ used to filter file path.
                 and fitness for purpose.
             " desc="" />
             </licensematcher>
-            <licensematcher name="Unknown License file reference" desc="">
+            <licensematcher name="LPPL-1.2" desc="">
                 <licensetext name="
                 Please read the WARNING, DISCLAIMER and PATENTS sections in the 
                 README file.
                 This program is released under the terms of the license contained
                 in the file LICENSE.
             " desc="" />
-            </licensematcher>
-            <licensematcher name="Unknown License file reference" desc="">
                 <licensetext name="
                 This program is distributed under the terms of the same license as bzip.
                 See the accompanying LICENSE file for the full text of the license.
             " desc="" />
-            </licensematcher>
-            <licensematcher name="Unknown License file reference" desc="">
                 <licensetext name="
                  https://github.com/nmoinvaz/minizip
                  This program is distributed under the terms of the same license as lzma.
