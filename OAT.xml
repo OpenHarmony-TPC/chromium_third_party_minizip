@@ -68,13 +68,13 @@ used to filter file path.
                  <policyitem type="compatibility" name="Brian Gladman License" path="lib/brg.*" desc="经法务确认经法务确认为宽松型许可证" />
                  <policyitem type="compatibility" name="zlib-acknowledgement" path="LICENSE" desc="经法务确认经法务确认为宽松型许可证" />
                  <policyitem type="compatibility" name="bzip2-1.0.6" path="lib/bzip2/LICENSE" desc="经法务确认经法务确认为宽松型许可证" />
-                 <policyitem type="compatibility" name="Unknown License file reference" path="lib/bzip2.*" desc="经法务确认经法务确认为宽松型许可证" />
-                 <policyitem type="compatibility" name="Unknown License file reference" path="mz*.*" desc="经法务确认经法务确认为宽松型许可证" />
             </policy>
         </policylist>
         <filefilterlist>
             <filefilter name="defaultPolicyFilter" desc="Filters for compatibility,license header policies">
                 <filteritem type="filepath" name="Minizip.podspec" desc="chromium原生文件无license" />
+                <filteritem type="filepath" name="lib/bzip2.*" desc="经确认该文件不会使用" />
+                <filteritem type="filepath" name="mz*.*" desc="经确认该文件不会使用" />
             </filefilter>
             <filefilter name="readmeOpenSourcefileNamePolicFilter">
                 <filteritem type="filepath" name="README.OpenSource" desc="Filter readme.opensource files" />
