@@ -73,6 +73,8 @@ used to filter file path.
         <filefilterlist>
             <filefilter name="defaultPolicyFilter" desc="Filters for compatibility,license header policies">
                 <filteritem type="filepath" name="Minizip.podspec" desc="chromium原生文件无license" />
+            </filefilter>
+            <filefilter name="defaultFilter" desc="File is not used">
                 <filteritem type="filepath" name="lib/bzip2.*" desc="经确认该文件不会使用" />
                 <filteritem type="filepath" name="mz*.*" desc="经确认该文件不会使用" />
             </filefilter>
