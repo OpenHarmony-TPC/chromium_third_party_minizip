@@ -4,7 +4,7 @@
         "License": "Zlib",
         "License File":"LICENSE",
         "Version Number": "1ff40343b55e738d941abb51c70eddb803db16e2",
-        "Owner": "huangjiewen2@huawei.com",
+        "Owner": "huamengzheng@huawei.com",
         "Upstream URL": "https://chromium.googlesource.com/external/github.com/nmoinvaz/minizip@1ff40343b55e738d941abb51c70eddb803db16e2",
         "Description": "第三方软件minizip，支持浏览、解压zip、rar、7z格式的压缩文件，支持压缩成zip格式的压缩文件"
     }
